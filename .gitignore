@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+*.ipynb.py
+
+# Envs
+.env
+.venv/
+env/
+venv/
+
+# Data & outputs
+data/
+outputs/
+runs/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
